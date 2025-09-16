@@ -1,18 +1,20 @@
-## Getting Started
+## Marvi Tracker: Sistema de Gerenciamento de Frotas
+O Marvi Tracker é um sistema de gerenciamento de frotas para caminhões e motoristas, atualmente em desenvolvimento. Construído em Java, o projeto foi concebido com uma arquitetura robusta e organizada em camadas, seguindo as melhores práticas de desenvolvimento de software.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Status e Próximos Passos:
 
-## Folder Structure
+Em Desenvolvimento: A fase atual do projeto foca na construção de uma interface de usuário completa e na implementação de todas as funcionalidades de CRUD (Criar, Ler, Atualizar, Deletar).
 
-The workspace contains two folders by default, where:
+## Recursos e Tecnologias:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Arquitetura em Camadas: O sistema é dividido em camadas de Modelo, DAO (acesso a dados), Serviço (lógica de negócio) e Controller (interface), garantindo alta coesão e baixo acoplamento.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Operações CRUD: Todas as operações de CRIAR, LER, ATUALIZAR e DELETAR para os dados de motoristas e caminhões estão implementadas.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Gerenciamento de Exceções: O sistema conta com uma camada de exceções personalizadas para tratar erros de forma robusta e amigável.
 
-## Dependency Management
+Persistência de Dados: A comunicação com o banco de dados é feita através de JDBC, garantindo a persistência dos dados.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Interface Gráfica de Usuário (GUI): A interface está sendo desenvolvida com JavaFX, permitindo a interação visual com os dados de forma eficiente.
+
+O Marvi Tracker serve como um modelo sólido para aplicações futuras, unindo a força de um backend bem estruturado com a usabilidade de um frontend funcional.
